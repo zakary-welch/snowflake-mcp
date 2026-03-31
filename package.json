@@ -1,6 +1,6 @@
 {
   "name": "snowflake-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "MCP server for executing Snowflake queries",
   "main": "dist/index.js",
   "bin": {
@@ -23,15 +23,15 @@
     "claude",
     "cursor"
   ],
-  "author": "Mohammad Fares",
+  "author": "Zakary Welch",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/faressoft/snowflake-mcp.git"
+    "url": "git+https://github.com/zakary-welch/snowflake-mcp.git"
   },
-  "homepage": "https://github.com/faressoft/snowflake-mcp#readme",
+  "homepage": "https://github.com/zakary-welch/snowflake-mcp#readme",
   "bugs": {
-    "url": "https://github.com/faressoft/snowflake-mcp/issues"
+    "url": "https://github.com/zakary-welch/snowflake-mcp/issues"
   },
   "engines": {
     "node": ">=18"
